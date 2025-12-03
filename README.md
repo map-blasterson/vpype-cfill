@@ -14,6 +14,12 @@ PyPI package: [https://pypi.org/project/vpype-cfill/](https://pypi.org/project/v
 pip install vpype-cfill
 ```
 
+pipx-based vpype install:
+
+```
+pipx inject vpype vpype-cfill
+```
+
 ### From Source
 
 ```bash
